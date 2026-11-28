@@ -13,8 +13,9 @@ in deze plugin, niet als aparte plugin.
 - **WordPress.org-richtlijnen:** externe dienst beschreven in `readme.txt`, niets naar Helder vóór
   het koppelen, geen gebundelde of externe JavaScript behalve het laadscript van Helder.
 - **Code en strings in het Engels** (WordPress-conventie, vertalingen via translate.wordpress.org
-  en `languages/`). Commentaar mag Engels. Klassen en methodes houden de Nederlandse namen uit de
-  monorepo (koppeling, klanttoken, opslag).
+  en `languages/`). Commentaar in het Engels. Nieuwe klassen, methodes en opties krijgen Engelse
+  namen (Jacky 28 november 2026). De bestaande Nederlandse namen (koppeling, klanttoken, opslag,
+  optie `helder_koppeling`) blijven tot het rechttrekken, dat geparkeerd is tot Shopify live is.
 - **Checks:** `composer install && composer lint` (PHPCS met WordPress Coding Standards) en
   `composer test`. CI draait ook Plugin Check.
 - **Uitgave:** versie in `helder.php`, `readme.txt` (Stable tag) en `HELDER_VERSION` gelijk
